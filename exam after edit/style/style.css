@@ -1,0 +1,263 @@
+ body {
+     font-family: "Montserrat", sans-serif
+ }
+
+ .my-bg {
+
+     --bs-tertiary-bg-rgb: transparnt
+ }
+
+ header {
+
+     background-image: url(../images/bg.jpg);
+     background-size: cover;
+
+ }
+
+ .cover {
+
+     background-color: rgba(0, 0, 0, 0.619);
+
+ }
+
+ .main-font {
+
+     font-size: 1.3rem;
+
+     font-weight: 700
+ }
+
+ .icon {
+     width: 2rem;
+     height: 2rem;
+
+     border-radius: 50%;
+
+ }
+
+ .animation h2 {
+     font-size: 4rem;
+ }
+
+ .animation span {
+     font-size: 4rem;
+ }
+
+ .section-1 {
+     padding: 6rem 0rem 6rem 0rem;
+ }
+
+ .edit {
+     --bs-progress-height: 1.2rem;
+ }
+
+ .edit2 {
+
+     flex-direction: row;
+     justify-content: space-between;
+     text-align: none;
+ }
+
+ .bottom-edit-1 {
+     --bs-btn-font-size: 0.8rem;
+
+     --bs-btn-bg: black;
+     --bs-btn-color: #fdfeff;
+     --bs-btn-hover-color: #000000;
+     --bs-btn-hover-bg: #fcfcfc;
+ }
+
+ .bottom-edit-2 {
+
+     --bs-btn-font-size: 0.8rem;
+ }
+
+ .serves {
+     background: #f7f7f7;
+     padding: 5rem 0rem;
+
+ }
+
+ .section-header {
+     margin-bottom: 6rem;
+ }
+
+
+ .item {
+     padding: 50px 20px;
+     background-color: #fff;
+
+     margin-bottom: 30px;
+     border-radius: 5px;
+ }
+
+ .bg-icon {
+     font-size: 30px;
+     width: 70px;
+     height: 70px;
+     border-radius: 50%;
+     background-color: whitesmoke;
+     text-align: center;
+     margin: auto;
+     padding-top: 12px;
+     color: #000000;
+
+ }
+
+ .item-hover:hover .bg-icon {
+     background-color: #000000;
+     color: white;
+
+
+ }
+ .work-header h3 { padding: 30px  0px 10px 0px  ;
+font-size: 45px;
+font-weight: 700;
+}
+
+ .work-cover {
+     background-color: rgba(255, 255, 255, 0.799);
+     position: absolute;
+     top: 3px;
+     left: 3px;
+     right: 3px;
+     bottom: 3px;
+     opacity: 0 ;
+     transition:opacity  0.6s 0s ;
+     
+ }
+ .work-icon {
+     width: 28px;
+     height: 28px;
+     border-radius: 50%;
+     background-color: #000000;
+     color: white;
+     text-align: center;
+     font-size: 12px;
+     padding-top: 5px;
+ }
+ .work-item:hover .work-cover  { 
+    
+    opacity: 1;
+ }
+ .work-icon:hover  { 
+
+background-color: white;
+color: #000000;
+
+ }
+ .work-bottom {     
+ 
+    --bs-nav-link-color:#000000 ;
+    --bs-nav-pills-link-active-bg: #0d6dfd00;
+    --bs-nav-pills-link-active-color: #252424;
+    --bs-link-hover-color: #070707;
+    font-weight: 600;
+ }
+  
+ .Testimonials-img  { 
+width: 100px;
+height:  100px;
+
+     }
+.carousel-indicators-rounded [ data-bs-target] {   width: 10px;
+    height: 10px;
+    border-radius: 50% ;
+    background-color: rgb(97, 96, 96) ;
+    margin-left: 10px;
+    margin-top: 35px;
+  
+     }
+     .numbers-item h3 { 
+        font-weight: 900;
+
+     }
+     .Our-Team  { 
+        padding-top: 3rem;
+        padding-bottom: 4rem;
+     }
+     .team-caption  { 
+
+        font-size: 22px;
+        text-align: center;
+       border-bottom-left-radius:  10px ;
+       border-bottom-right-radius : 10px
+     }
+     .team-item { 
+    
+        position: absolute;
+        top: 160px;
+        bottom: 160px;
+        right: 110px;
+        left: 110px ;
+        background-color:rgba(255, 255, 255, 0.808);
+        opacity: 0; 
+        transition: all  1s ;
+        
+     }
+     .team-icon { 
+        width: 30px;
+
+        height: 30px;
+        border-radius: 50%;
+        background-color:black ;
+        color: white;
+        padding-top: 4px;
+        text-align: center;
+        margin-right: 1.5px; 
+     }
+
+     .team-img{ 
+        overflow: hidden;   
+     }
+
+
+     .team-img:hover img { 
+        transform  : scale(1.2 , 1.2 ) ;
+        transition:transform  0.7s  ease;
+     }
+     .team-img:hover .team-item  {  
+       opacity: 1;
+       transform: rotateY(180deg);
+       position: absolute;
+       top: 2px;
+       bottom: 2px;
+       right: 2px;
+       left: 2px
+       ;
+       }
+
+
+       .Contact { 
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+       }
+       .contact-header h3 { 
+        font-size:2.5rem ;
+
+        font-weight: 800;
+       }
+       .contact-icon { 
+        text-align: center;
+        font-size: 25px;
+        width: 55px ;
+        height: 55px ;
+        border-radius: 50%;
+        background-color: whitesmoke;
+        color: black;
+        padding-top: 10PX;
+       }
+       .contact-item:hover .contact-icon {
+        background-color: #000000;
+        color: white;
+       }
+       .form  { 
+        margin-top:4rem;
+       }
+        textarea.form-control  {  min-height : 150px
+         }
+    
+       
+
+
+ 
